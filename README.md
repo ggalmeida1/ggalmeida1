@@ -33,4 +33,8 @@ Most of my recent work is in private repositories. Many of the public ones are o
 - AWS Certified Cloud Practitioner (2023)
 - Portuguese (native), English (fluent), Spanish (professional working)
 
+## Awards
+
+FIAP student competitions: 1st place in the Sustainability Cup (2021), Python Challenge Cup (2021) and AI Challenge Cup (2020), and 3rd place in the Robotics Cup (2019).
+
 [LinkedIn](https://www.linkedin.com/in/ggalmeida)
